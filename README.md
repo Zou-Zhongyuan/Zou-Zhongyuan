@@ -23,8 +23,8 @@ Software Engineering · Xiamen University Malaysia
 
 | 项目 | 可以做什么 | 入口 |
 | --- | --- | --- |
-| **[AirTrackpad](https://github.com/Zou-Zhongyuan/AirTrackpad)** · Swift / JavaScript | 用 iPhone 操作 Mac，试试三指拖动和抬手接力。手机端用浏览器打开。 | [下载 macOS 版（Apple 芯片）](https://github.com/Zou-Zhongyuan/AirTrackpad/releases/download/v1.1.0/AirTrackpad-v1.1.0-macOS-arm64.zip) · [手势演示](https://zou-zhongyuan.github.io/AirTrackpad/) |
-| **[Campus Rush](https://github.com/Zou-Zhongyuan/Campus-Rush)** · Unity / C# | 在厦大马来西亚分校的像素地图上安排取餐路线，平衡拼单收益和送达时间。 | [下载 macOS 版](https://github.com/Zou-Zhongyuan/Campus-Rush/releases/download/v3.1.1/CampusRush_v3.1.1_macOS.zip) · [Windows x64 版](https://github.com/Zou-Zhongyuan/Campus-Rush/releases/download/v3.1.1/CampusRush_v3.1.1_Windows_x64.zip) |
+| **[AirTrackpad](https://github.com/Zou-Zhongyuan/AirTrackpad)** · Swift / JavaScript | 用 iPhone 操作 Mac，试试三指拖动和抬手接力。手机端用浏览器打开。 | [下载 DMG（Apple 芯片）](https://github.com/Zou-Zhongyuan/AirTrackpad/releases/download/v1.1.0/AirTrackpad-v1.1.0-macOS-arm64.dmg) · [安装图解](https://zou-zhongyuan.github.io/AirTrackpad/#quickstart) · [手势演示](https://zou-zhongyuan.github.io/AirTrackpad/) |
+| **[Campus Rush](https://github.com/Zou-Zhongyuan/Campus-Rush)** · Unity / C# | 在厦大马来西亚分校的像素地图上安排取餐路线，平衡拼单收益和送达时间。 | [在线玩](https://zou-zhongyuan.github.io/Campus-Rush/) · [下载 macOS 版](https://github.com/Zou-Zhongyuan/Campus-Rush/releases/download/v3.1.1/CampusRush_v3.1.1_macOS.zip) · [Windows x64 版](https://github.com/Zou-Zhongyuan/Campus-Rush/releases/download/v3.1.1/CampusRush_v3.1.1_Windows_x64.zip) |
 | **[preCoach](https://github.com/Zou-Zhongyuan/preCoach)** · Python | 将 Markdown 演讲稿转成离线排练页。按 M 切换长短稿，按空格开始计时。 | [下载工具包](https://github.com/Zou-Zhongyuan/preCoach/releases/download/v1.0.0/preCoach-v1.0.0.zip) · [打开排练示例](https://zou-zhongyuan.github.io/preCoach/demo.html) |
 
 ## Antigravity 工具
