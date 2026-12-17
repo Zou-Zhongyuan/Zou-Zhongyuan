@@ -8,7 +8,7 @@
 
 Software Engineering · Xiamen University Malaysia
 
-我关注推荐系统离线评测和后端工作流。作品档案记录了各项目的可检查产物、实验范围和当前进度。
+我研究推荐系统的离线评测，也写日常会用到的软件。这里可以用同一组数据比较两种排序结果，试着排练一场英文演讲，或在模拟校园里调度外卖骑手。
 
 [作品档案](https://zou-zhongyuan.github.io/projects.html) · [交互实验台](https://zou-zhongyuan.github.io/) · [技术笔记](https://zou-zhongyuan.github.io/#writing)
 
@@ -17,7 +17,20 @@ Software Engineering · Xiamen University Malaysia
 | 项目 | 值得看的问题 | 入口 |
 | --- | --- | --- |
 | **RankLab** | 同一套重排模型在 MovieLens 1M 全候选评测中胜出，切换到抽样候选后落后。案例给出了拆分、候选池和逐用户汇总方法。 | [案例研究](https://zou-zhongyuan.github.io/#article-rank-inversion) · [交互图表](https://zou-zhongyuan.github.io/#ranklab) |
-| **Campus Checkout** | 把订单履约和支付结算分开，处理重复回调、错序和拒单退款。Python 标准库示例附 16 项单元测试。 | [公开源码](https://github.com/Zou-Zhongyuan/campus-checkout-workflow) · [设计笔记](https://zou-zhongyuan.github.io/#article-payment-acceptance) |
+| **Campus Checkout** | 把订单履约和支付结算分开，处理重复回调、错序和拒单退款。用 Python 标准库运行示例和回归测试。 | [公开源码](https://github.com/Zou-Zhongyuan/campus-checkout-workflow) · [设计笔记](https://zou-zhongyuan.github.io/#article-payment-acceptance) |
+
+## 可以直接试用的项目
+
+| 项目 | 可以做什么 | 入口 |
+| --- | --- | --- |
+| **[AirTrackpad](https://github.com/Zou-Zhongyuan/AirTrackpad)** · Swift / JavaScript | 用 iPhone 操作 Mac，试试三指拖动和抬手接力。手机端用浏览器打开。 | [手势演示](https://zou-zhongyuan.github.io/AirTrackpad/) |
+| **[Campus Rush](https://github.com/Zou-Zhongyuan/Campus-Rush)** · Unity / C# | 在厦大马来西亚分校的像素地图上安排取餐路线，平衡拼单收益和送达时间。 | [下载 macOS / Windows 版](https://github.com/Zou-Zhongyuan/Campus-Rush/releases/latest) |
+| **[preCoach](https://github.com/Zou-Zhongyuan/preCoach)** · Python | 将 Markdown 演讲稿转成离线排练页。按 M 切换长短稿，按空格开始计时。 | [打开排练示例](https://zou-zhongyuan.github.io/preCoach/demo.html) |
+
+## Antigravity 工具
+
+- [文档预览](https://github.com/Zou-Zhongyuan/antigravity-doc-preview) 在侧边栏切换 Word、PDF、表格和演示文稿。[查看交互演示](https://zou-zhongyuan.github.io/antigravity-doc-preview/)
+- [工具箱](https://github.com/Zou-Zhongyuan/antigravity-toolkit) 提供 Word 模板回填、插件更新和 macOS 自动化脚本。[查看文档生成器](https://github.com/Zou-Zhongyuan/antigravity-toolkit/tree/main/skills/docx-builder)
 
 ## 工程原型与研究
 
