@@ -1,10 +1,11 @@
-<div align="center">
+<a href="https://zou-zhongyuan.github.io/#showreel">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./hero-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./hero-light.svg">
-    <img alt="Zhongyuan Zou — Software Engineering at Xiamen University Malaysia" src="./hero-light.svg" width="100%">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./showreel.jpg">
+    <img src="./showreel.webp" width="100%" alt="Zhongyuan Zou 的 GitHub 作品集《点开试试》 · 点击播放 72 秒宣传片">
   </picture>
-</div>
+</a>
+
+**[▶ 播放作品集 · 01:12](https://zou-zhongyuan.github.io/#showreel)** · [直接观看 MP4](https://zou-zhongyuan.github.io/media/showreel.mp4)
 
 Software Engineering · Xiamen University Malaysia
 
@@ -33,6 +34,14 @@ Software Engineering · Xiamen University Malaysia
 - [工具箱](https://github.com/Zou-Zhongyuan/antigravity-toolkit) 提供 Word 模板回填、插件更新和 macOS 自动化脚本。[下载工具箱](https://github.com/Zou-Zhongyuan/antigravity-toolkit/releases/download/v1.0.0/antigravity-toolkit-v1.0.0.zip) · [查看文档生成器](https://github.com/Zou-Zhongyuan/antigravity-toolkit/tree/main/skills/docx-builder)
 
 ## 工程原型与研究
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./hero-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./hero-light.svg">
+    <img alt="Zhongyuan Zou — Software Engineering at Xiamen University Malaysia" src="./hero-light.svg" width="100%">
+  </picture>
+</div>
 
 - [AgentMemoryLab](https://zou-zhongyuan.github.io/projects.html#memory) — 检索对比与 tokenizer 预算核算。
 - [ForgePilot](https://zou-zhongyuan.github.io/projects.html#workflow) — 模拟工作流、人工审批与预算控制。
