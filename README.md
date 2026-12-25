@@ -1,11 +1,13 @@
-<a href="https://zou-zhongyuan.github.io/#showreel">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./showreel.jpg">
-    <img src="./showreel.webp" width="100%" alt="Zhongyuan Zou 的 GitHub 作品集《点开试试》 · 点击播放 72 秒宣传片">
-  </picture>
-</a>
-
-**[▶ 播放作品集 · 01:12](https://zou-zhongyuan.github.io/#showreel)** · [直接观看 MP4](https://zou-zhongyuan.github.io/media/showreel.mp4)
+<p align="center">
+  <a href="https://zou-zhongyuan.github.io/watch/zhongyuan-zou/">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="./showreel.jpg">
+      <img src="./showreel.webp" alt="Zhongyuan Zou · 从源码、演示和实验记录认识开发者。 点击观看有声版。" width="800">
+    </picture>
+  </a>
+  <br>
+  <a href="https://zou-zhongyuan.github.io/watch/zhongyuan-zou/"><strong>▶ 播放 Zhongyuan Zou 宣传片 · 00:21</strong></a> &nbsp;·&nbsp; <a href="https://raw.githubusercontent.com/Zou-Zhongyuan/Zou-Zhongyuan/main/docs/film/zhongyuan-zou.mp4">高清 MP4</a>
+</p>
 
 Software Engineering · Xiamen University Malaysia
 
